@@ -1,0 +1,8 @@
+![Books](https://github.com/user-attachments/assets/48f50ea9-a16f-469b-982f-21516ad6fcf4)
+![Bus station](https://github.com/user-attachments/assets/5616aa6c-4bd6-48c0-84a6-56744fc22d46)
+![Music school day](https://github.com/user-attachments/assets/11fe84bc-d4db-4d6b-9a7e-66b7b755293e)
+![Music school night](https://github.com/user-attachments/assets/54bbe054-cbd6-402a-bed2-2e7a1e19b156)
+![Me on mountain 1](https://github.com/user-attachments/assets/05c21f54-9d1a-401d-9a8f-4ecd1fee3d9e)
+![Me on mountain 2](https://github.com/user-attachments/assets/2b03ede0-fea3-4302-8c3c-7d380026cb7d)
+![Me on mountain 3](https://github.com/user-attachments/assets/1b9d6e2e-a8a0-4da2-8638-8c3aab05b2a8)
+![Me on mountain 4](https://github.com/user-attachments/assets/5bd067c9-3b79-4031-bc8f-1226798e263e)
